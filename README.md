@@ -1,32 +1,42 @@
 # 🍃 Math Expression Leaf
 
-**Math Expression Leaf** es un intérprete de expresiones matemáticas desarrollado como trabajo de grado, adscrito a la Escuela de <a href="https://ingsistemas.uis.edu.co/eisi/" target="_blank">Ingeniería de Sistemas</a> de la <a href="https://uis.edu.co/es/" target="_blank">Universidad Industrial de Santander (UIS)</a>, en el marco de trabajo del grupo de investigación <a href="https://simon.uis.edu.co/" target="_blank">SIMON</a>.
+**Math Expression Leaf** es un intérprete de expresiones matemáticas desarrollado en Delphi, concebido como una herramienta para la evaluación de expresiones dentro de aplicaciones de simulación y software científico.
+
+El proyecto fue desarrollado en el marco de las actividades del grupo de investigación <a href="https://simon.uis.edu.co/" target="_blank">SIMON</a>, adscrito a la <a href="https://uis.edu.co/es/" target="_blank">Universidad Industrial de Santander (UIS)</a>, como parte de una línea de trabajo orientada al diseño e implementación de herramientas para el procesamiento de expresiones matemáticas.
 
 ## 📘 Descripción
 
-Math Expression Leaf es una herramienta orientada a la evaluación e interpretación de expresiones matemáticas, siguiendo el orden de evaluación definido por el usuario (orden de llamada). Su propósito es servir como herramienta evaluativa en el desarrollo de software de simulación.
+Math Expression Leaf implementa un motor de interpretación de expresiones matemáticas capaz de analizar, validar y evaluar expresiones en tiempo real, respetando el orden de evaluación definido por el usuario.
+
+El sistema fue diseñado con un enfoque modular para facilitar su integración en aplicaciones de simulación, permitiendo extender sus capacidades mediante funciones personalizadas, bibliotecas dinámicas y escenarios de evaluación configurables.
 
 ## ⚙️ Características
-- Intérprete (realiza un proceso de transpilación para mejorar los tiempos de respuesta) de expresiones matemáticas en tiempo real.
-- Soporte para variables, constantes y constantes globales.
-- Soporta operaciones aritméticas, lógicas y comparativas.
-- Soporte para funciones: incluye funciones internas, carga de funciones mediante punteros y desde DLLs.
-- Soporte para escenarios de evaluación.
-- Manejo exhaustivo de errores durante los procesos de interpretación y transpilación, con generación de reportes detallados que indican la causa y el origen del problema.
-- Arquitectura modular desarrollada en Delphi (RAD Studio).
-- Componente de código diseñado para integrarse fácilmente en otros proyectos de software.
-- Interfaz gráfica intuitiva utilizando VCL (su propósito es demostrar el funcionamiento del componente).
-- Amplio conjunto de pruebas evaluativas: unitarias, funcionales, de integración y de caja negra.
 
+- Intérprete de expresiones matemáticas con un proceso interno de transpilación para optimizar los tiempos de evaluación.
+- Soporte para variables, constantes y constantes globales.
+- Operadores aritméticos, lógicos y comparativos.
+- Funciones internas y extensibilidad mediante punteros y bibliotecas dinámicas (DLL).
+- Soporte para escenarios de evaluación.
+- Sistema de diagnóstico con reportes detallados de errores durante las fases de interpretación y transpilación.
+- Arquitectura modular desarrollada en Delphi (RAD Studio).
+- Componente reutilizable diseñado para integrarse en aplicaciones de terceros.
+- Interfaz gráfica desarrollada con VCL para demostrar las capacidades del motor de interpretación.
+- Conjunto de pruebas unitarias, funcionales, de integración y de caja negra.
 
 ## 💻 Tecnologías utilizadas
 
-- **Delphi** (RAD Studio)
-- **VCL** (Visual Component Library)
+- **Delphi (RAD Studio)**
+- **VCL (Visual Component Library)**
 
-## 🧠 Créditos
+## 📦 Contenido del repositorio
 
-Desarrollado por **Lewing Andrés Méndez Ortiz** como parte del trabajo de grado en Ingeniería de Sistemas, con apoyo del grupo de investigación <a href="https://simon.uis.edu.co/" target="_blank">SIMON</a> perteneciente a la <a href="https://uis.edu.co/es/" target="_blank">Universidad Industrial de Santander</a>.
+Este repositorio tiene como finalidad presentar el proyecto y distribuir la aplicación compilada junto con su documentación.
+
+El código fuente no forma parte de esta publicación.
+
+## 🧠 Autor
+
+Desarrollado por **Lewing Andrés Méndez Ortiz** en el marco de las actividades del grupo de investigación <a href="https://simon.uis.edu.co/" target="_blank">SIMON</a>, perteneciente a la <a href="https://uis.edu.co/es/" target="_blank">Universidad Industrial de Santander (UIS)</a>.
 
 ---
 
