@@ -34,6 +34,15 @@ Este repositorio tiene como finalidad presentar el proyecto y distribuir la apli
 
 El código fuente no forma parte de esta publicación.
 
+### 📺 Presentación del Proyecto
+
+Video presentación de la implementación del componente de código:
+
+[![Ver presentación del proyecto](https://shields.io)](https://www.youtube.com/watch?v=DSrGTzXCqNI)
+
+▶️ [Haz clic aquí para ver la videodemostración](https://www.youtube.com/watch?v=DSrGTzXCqNI)
+
+
 ## 🧠 Autor
 
 Desarrollado por **Lewing Andrés Méndez Ortiz** en el marco de las actividades del grupo de investigación <a href="https://simon.uis.edu.co/" target="_blank">SIMON</a>, perteneciente a la <a href="https://uis.edu.co/es/" target="_blank">Universidad Industrial de Santander (UIS)</a>.
