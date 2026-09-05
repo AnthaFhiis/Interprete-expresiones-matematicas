@@ -38,8 +38,6 @@ El código fuente no forma parte de esta publicación.
 
 Video presentación de la implementación del componente de código:
 
-[![Ver presentación del proyecto](https://shields.io)](https://www.youtube.com/watch?v=DSrGTzXCqNI)
-
 ▶️ [Haz clic aquí para ver la videodemostración](https://www.youtube.com/watch?v=DSrGTzXCqNI)
 
 
